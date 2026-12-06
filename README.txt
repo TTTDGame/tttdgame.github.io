@@ -1,1 +1,0 @@
-UPLOAD index.html, privacy.html, support.html, app-ads.txt to repository root. Before release: replace support email, confirm developer display name and actual data practices, SDKs, retention, age audience, deletion process; revise privacy draft and remove draft notice only after review. Verify publisher line in AdMob. Enable GitHub Pages main / (root).
